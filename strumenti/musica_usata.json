@@ -84,5 +84,19 @@
   "stile": "carica",
   "trasp": -3,
   "seed": 83
+ },
+ {
+  "data": "2026-12-01",
+  "id": "2026-12-01-reel-fasi-allenamento",
+  "stile": "ritmo",
+  "trasp": 3,
+  "seed": 89
+ },
+ {
+  "data": "2026-12-04",
+  "id": "2026-12-04-reel-palestra-normale",
+  "stile": "energia",
+  "trasp": -1,
+  "seed": 97
  }
 ]

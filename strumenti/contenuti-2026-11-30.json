@@ -1,0 +1,212 @@
+{
+ "contenuti": [
+  {
+   "id": "2026-11-30-carosello-correre-da-stanchi",
+   "tipo": "carosello",
+   "pilastro": "informativo",
+   "data": "2026-11-30",
+   "ora": "18:30",
+   "titolo": "Correre da stanchi: come allenarlo in una palestra normale",
+   "slide": [
+    {
+     "etichetta": "Primo HYROX",
+     "titolo": "Correre <em>da stanchi.</em>",
+     "testo": "La parte più dura del primo HYROX? Ripartire a correre appena finisci una stazione. Si allena, anche in una palestra normale.",
+     "chiusura": "Salvalo per il prossimo allenamento."
+    },
+    {
+     "etichetta": "Il perché",
+     "titolo": "In gara corri <em>8 volte.</em>",
+     "testo": "8 tratti da 1 km, alternati alle 8 stazioni. Se ti alleni a correre solo da fresco, in gara le gambe ti sorprendono."
+    },
+    {
+     "etichetta": "Allenamento 1",
+     "titolo": "Corsa + <em>affondi.</em>",
+     "testo": "Corri 500 metri sul tapis roulant, poi 20 affondi camminati. Ripeti 4 volte, senza pause tra corsa e affondi."
+    },
+    {
+     "etichetta": "Allenamento 2",
+     "titolo": "Corsa + <em>squat.</em>",
+     "testo": "Corri 500 metri, poi 15 squat con un manubrio o una palla medica al petto, come nei wall ball. Ripeti 4 volte."
+    },
+    {
+     "etichetta": "Il trucco",
+     "titolo": "I primi metri <em>piano.</em>",
+     "lista": [
+      "Riparti più piano del tuo ritmo",
+      "Respira lungo e rilassa le spalle",
+      "Dopo 200 metri torna al tuo passo",
+      "Cammina solo se serve davvero"
+     ]
+    },
+    {
+     "etichetta": "Il piano completo",
+     "titolo": "Allenalo <em>ogni settimana.</em>",
+     "testo": "In Primo Traguardo gli allenamenti corsa + stazione sono già nel piano, con l'alternativa per ogni stazione se la tua palestra non ha gli attrezzi HYROX.",
+     "chiusura": "Link in bio."
+    }
+   ],
+   "didascalia": "Finisci una stazione e la corsa dopo ti sembra impossibile? 🦵\nÈ la parte più dura del primo HYROX, ma si allena anche in una palestra normale: corsa + affondi, corsa + squat, e i primi metri sempre più piano.\nSalvalo e provalo al prossimo allenamento.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-01-reel-fasi-allenamento",
+   "tipo": "reel",
+   "pilastro": "intrattenimento",
+   "voce": false,
+   "musica": "ritmo",
+   "trasp": 3,
+   "seed": 89,
+   "data": "2026-12-01",
+   "ora": "18:30",
+   "titolo": "Le fasi di ogni allenamento HYROX",
+   "scene": [
+    {
+     "etichetta": "Ti ritrovi?",
+     "titolo": "Le fasi di ogni <em>allenamento HYROX.</em>",
+     "rivela": {
+      "testo": "Dalla prima all'ultima."
+     }
+    },
+    {
+     "etichetta": "Il riscaldamento",
+     "titolo": "Oggi <em>spacco tutto.</em>",
+     "rivela": {
+      "testo": "Musica giusta, scarpe allacciate."
+     }
+    },
+    {
+     "etichetta": "Il primo km",
+     "titolo": "Facile, <em>troppo facile.</em>",
+     "rivela": {
+      "testo": "Forse sto andando troppo piano?"
+     }
+    },
+    {
+     "etichetta": "I burpee",
+     "titolo": "Le gambe <em>non sono più mie.</em>",
+     "rivela": {
+      "testo": "Chi li ha inventati, i burpee?"
+     }
+    },
+    {
+     "etichetta": "Alla fine",
+     "titolo": "Quando lo <em>rifacciamo?</em>",
+     "rivela": {
+      "testo": "Ogni volta, sempre uguale."
+     }
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     }
+    }
+   ],
+   "didascalia": "Parti convinto, al primo km ti senti un fenomeno, poi arrivano i burpee… e a fine allenamento vuoi già rifarlo. 😅\nIn quale fase ti riconosci di più? Scrivilo nei commenti e tagga chi si allena con te.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-02-post-zaino-sandbag",
+   "tipo": "post",
+   "pilastro": "informativo",
+   "data": "2026-12-02",
+   "ora": "18:30",
+   "titolo": "Sandbag Lunges senza sandbag: usa uno zaino",
+   "etichetta": "Primo HYROX",
+   "titolo_grafica": "x",
+   "slide": [
+    {
+     "etichetta": "Sandbag Lunges",
+     "titolo": "Niente sandbag? <em>Usa uno zaino.</em>",
+     "testo": "Mettici dentro qualche bottiglia d'acqua o dei libri, stringi bene gli spallacci e tienilo sulle spalle. Passi lunghi, busto dritto, il ginocchio dietro sfiora il pavimento. Provalo su 20 metri, poi corri.",
+     "chiusura": "Salvalo."
+    }
+   ],
+   "didascalia": "La tua palestra non ha il sandbag e non sai come allenare gli affondi? 🎒\nRiempi uno zaino con bottiglie d'acqua o libri, tienilo ben stretto sulle spalle e fai passi lunghi con il busto dritto. Provalo su 20 metri e poi riparti a correre.\nSalvalo.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-04-reel-palestra-normale",
+   "tipo": "reel",
+   "pilastro": "identitario",
+   "voce": true,
+   "tono_voce": "caldo",
+   "musica": "energia",
+   "trasp": -1,
+   "seed": 97,
+   "data": "2026-12-04",
+   "ora": "18:30",
+   "titolo": "Ti alleni in una palestra normale? Va bene così (con voce)",
+   "scene": [
+    {
+     "etichetta": "Il dubbio",
+     "titolo": "Ti alleni in una <em>palestra normale?</em>",
+     "rivela": {
+      "testo": "Niente slitta, niente attrezzi speciali."
+     },
+     "voce": "Ti alleni in una palestra normale? Niente slitta, niente attrezzi speciali."
+    },
+    {
+     "etichetta": "In cosa crediamo",
+     "titolo": "Va bene <em>così.</em>",
+     "rivela": {
+      "testo": "Il primo HYROX si prepara anche lì."
+     },
+     "voce": "Va bene così. Il primo Hyrox si prepara anche lì."
+    },
+    {
+     "etichetta": "Il fatto",
+     "titolo": "Ogni stazione ha <em style=\"font-size:118px\">un'alternativa.</em>",
+     "rivela": {
+      "testo": "Con gli attrezzi che hai già."
+     },
+     "voce": "Ogni stazione ha un'alternativa. Con gli attrezzi che hai già."
+    },
+    {
+     "etichetta": "La soluzione",
+     "titolo": "Conta la <em>costanza.</em>",
+     "rivela": {
+      "testo": "Più dell'attrezzo perfetto."
+     },
+     "voce": "Conta la costanza. Più dell'attrezzo perfetto."
+    },
+    {
+     "etichetta": "Il traguardo",
+     "titolo": "Una settimana <em>alla volta.</em>",
+     "rivela": {
+      "testo": "Fino alla linea d'arrivo."
+     },
+     "voce": "Una settimana alla volta. Fino alla linea d'arrivo."
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     },
+     "voce": "La checklist del giorno gara. Scrivi checklist nei commenti."
+    }
+   ],
+   "didascalia": "Pensi di non poter preparare HYROX perché nella tua palestra non c'è la slitta? 🏋️\nVa bene così: per ogni stazione esiste un'alternativa con gli attrezzi che hai già. Conta allenarsi con costanza, una settimana alla volta.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-06-post-fatto-palestra",
+   "tipo": "post",
+   "pilastro": "commerciale",
+   "stile": "chiaro",
+   "data": "2026-12-06",
+   "ora": "10:00",
+   "titolo": "Fatto per la tua palestra (27 €)",
+   "titolo_grafica": "Fatto per<br>la tua<br><em>palestra.</em>",
+   "testo": "Per ogni stazione l'alternativa con gli attrezzi che hai già. Test iniziale, piano di 12 settimane o Express da 6, ritmo gara e timer nell'app.",
+   "bollo": {
+    "sopra": "GUIDA + APP",
+    "grande": "27 €",
+    "sotto": "UNA TANTUM"
+   },
+   "barra": "Primo Traguardo – 27 €",
+   "didascalia": "Vuoi fare il tuo primo HYROX ma ti alleni in una palestra normale? 🏁\nPrimo Traguardo è pensato per te: per ogni stazione trovi l'alternativa con gli attrezzi che hai già, e nell'app il test iniziale, il piano di 12 settimane o l'Express da 6, il ritmo gara e il timer.\nGuida + app a 27 €, pagamento unico, niente abbonamento.\n\nLink in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  }
+ ]
+}
