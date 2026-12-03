@@ -1,0 +1,212 @@
+{
+ "contenuti": [
+  {
+   "id": "2026-12-07-carosello-cose-che-nessuno-dice",
+   "tipo": "carosello",
+   "pilastro": "informativo",
+   "data": "2026-12-07",
+   "ora": "18:30",
+   "titolo": "4 cose che nessuno ti dice prima del primo HYROX",
+   "slide": [
+    {
+     "etichetta": "Primo HYROX",
+     "titolo": "4 cose che <em>nessuno ti dice.</em>",
+     "testo": "Ti sei allenato sulle stazioni, ma il giorno gara ci sono dettagli che sorprendono chi è alla prima volta.",
+     "chiusura": "Salvalo prima della gara."
+    },
+    {
+     "etichetta": "1 · La Roxzone",
+     "titolo": "Il tempo corre <em>anche lì.</em>",
+     "testo": "Tra la corsa e ogni stazione attraversi la Roxzone, la zona di passaggio. Il cronometro non si ferma: cammina svelto e non perderti a guardarti intorno."
+    },
+    {
+     "etichetta": "2 · La prima corsa",
+     "titolo": "Tutti partono <em>forte.</em>",
+     "testo": "Musica, pubblico, adrenalina: al primo km è facile farsi trascinare. Lascia andare gli altri e corri al tuo ritmo. Di km ne mancano altri sette."
+    },
+    {
+     "etichetta": "3 · I giudici",
+     "titolo": "Le ripetizioni <em>si contano.</em>",
+     "testo": "Ai wall ball la palla deve toccare il bersaglio e lo squat deve essere completo, altrimenti la ripetizione non vale. Allenati da subito con lo squat profondo."
+    },
+    {
+     "etichetta": "4 · Cibo e acqua",
+     "titolo": "Niente di <em>nuovo.</em>",
+     "lista": [
+      "Colazione che conosci già",
+      "Qualche ora prima della partenza",
+      "Una borraccia sempre con te",
+      "Scarpe e vestiti già provati"
+     ]
+    },
+    {
+     "etichetta": "Il piano completo",
+     "titolo": "Arrivi al via <em>preparato.</em>",
+     "testo": "In Primo Traguardo trovi il piano settimana per settimana e una parte dedicata al giorno gara, dalla sera prima al traguardo.",
+     "chiusura": "Link in bio."
+    }
+   ],
+   "didascalia": "Hai allenato le stazioni, ma sai cosa ti aspetta davvero il giorno del tuo primo HYROX? 🏁\nIl cronometro corre anche nella Roxzone, al primo km tutti partono forte, i giudici contano ogni ripetizione e il giorno gara niente di nuovo da mangiare o da indossare.\nSalvalo e riaprilo la settimana della gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-08-reel-stazione-paura",
+   "tipo": "reel",
+   "pilastro": "intrattenimento",
+   "voce": false,
+   "musica": "grinta",
+   "trasp": 1,
+   "seed": 101,
+   "data": "2026-12-08",
+   "ora": "18:30",
+   "titolo": "Quale stazione ti fa più paura?",
+   "scene": [
+    {
+     "etichetta": "Domanda seria",
+     "titolo": "Quale stazione ti fa <em>più paura?</em>",
+     "rivela": {
+      "testo": "Sii sincero."
+     }
+    },
+    {
+     "etichetta": "Sled Push",
+     "titolo": "La slitta che <em>non si muove.</em>",
+     "rivela": {
+      "testo": "Spingi, spingi… è ancora lì."
+     }
+    },
+    {
+     "etichetta": "Burpee Broad Jump",
+     "titolo": "Salto, giù,<br><em>e ancora.</em>",
+     "rivela": {
+      "testo": "Il traguardo della stazione non si avvicina mai."
+     }
+    },
+    {
+     "etichetta": "Wall Ball",
+     "titolo": "Proprio<br><em>alla fine.</em>",
+     "rivela": {
+      "testo": "Quando le gambe hanno già dato tutto."
+     }
+    },
+    {
+     "etichetta": "Ammettilo",
+     "titolo": "Oppure<br><em>tutte e tre?</em>",
+     "rivela": {
+      "testo": "Scrivi la tua nei commenti."
+     }
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     }
+    }
+   ],
+   "didascalia": "La slitta che non si muove, i burpee che non finiscono mai o i wall ball proprio alla fine? 😅\nScrivi nei commenti la stazione che ti fa più paura e tagga chi si allena con te: vediamo quale vince.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-09-post-vogatore-gambe",
+   "tipo": "post",
+   "pilastro": "informativo",
+   "data": "2026-12-09",
+   "ora": "18:30",
+   "titolo": "Al vogatore spingi con le gambe",
+   "etichetta": "Primo HYROX",
+   "titolo_grafica": "x",
+   "slide": [
+    {
+     "etichetta": "Rowing",
+     "titolo": "Al vogatore <em>spingi con le gambe.</em>",
+     "testo": "Prima le gambe, poi il busto, per ultime le braccia. Al ritorno l'ordine si inverte. Tirate lunghe e ritmo tranquillo: risparmi le braccia per il Farmers Carry, che arriva subito dopo.",
+     "chiusura": "Salvalo."
+    }
+   ],
+   "didascalia": "Al vogatore tiri forte con le braccia e al Farmers Carry le mani non tengono più? 🚣\nSpingi prima con le gambe, poi apri il busto e solo alla fine tira con le braccia. Tirate lunghe e ritmo tranquillo: le braccia ti servono per la stazione dopo.\nSalvalo e provalo al prossimo allenamento.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-11-reel-da-dove-iniziare",
+   "tipo": "reel",
+   "pilastro": "identitario",
+   "voce": true,
+   "tono_voce": "caldo",
+   "musica": "carica",
+   "trasp": 2,
+   "seed": 103,
+   "data": "2026-12-11",
+   "ora": "18:30",
+   "titolo": "Non sai da dove iniziare? Nessuno lo sa, la prima volta (con voce)",
+   "scene": [
+    {
+     "etichetta": "Il dubbio",
+     "titolo": "Non sai da dove <em>iniziare?</em>",
+     "rivela": {
+      "testo": "Corsa, stazioni, attrezzi: troppe cose."
+     },
+     "voce": "Non sai da dove iniziare? Corsa, stazioni, attrezzi: troppe cose."
+    },
+    {
+     "etichetta": "Tranquillo",
+     "titolo": "Nessuno lo sa, <em>la prima volta.</em>",
+     "rivela": {
+      "testo": "Tutti siamo partiti da qui."
+     },
+     "voce": "Nessuno lo sa, la prima volta. Tutti siamo partiti da qui."
+    },
+    {
+     "etichetta": "In cosa crediamo",
+     "titolo": "Non serve <em>sapere tutto.</em>",
+     "rivela": {
+      "testo": "Serve sapere cosa fare oggi."
+     },
+     "voce": "Non serve sapere tutto. Serve sapere cosa fare oggi."
+    },
+    {
+     "etichetta": "La soluzione",
+     "titolo": "Un allenamento <em>alla volta.</em>",
+     "rivela": {
+      "testo": "Il resto arriva settimana dopo settimana."
+     },
+     "voce": "Un allenamento alla volta. Il resto arriva settimana dopo settimana."
+    },
+    {
+     "etichetta": "Il traguardo",
+     "titolo": "E un giorno<br><em>ci sei.</em>",
+     "rivela": {
+      "testo": "Sulla linea d'arrivo."
+     },
+     "voce": "E un giorno ci sei. Sulla linea d'arrivo."
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     },
+     "voce": "La checklist del giorno gara. Scrivi checklist nei commenti."
+    }
+   ],
+   "didascalia": "Vuoi fare il tuo primo HYROX ma non sai nemmeno da dove cominciare? 🤍\nÈ normale: la prima volta nessuno lo sa. Non serve sapere tutto, serve sapere cosa fare oggi. Un allenamento alla volta, il resto arriva.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-13-post-coach-in-tasca",
+   "tipo": "post",
+   "pilastro": "commerciale",
+   "stile": "chiaro",
+   "data": "2026-12-13",
+   "ora": "10:00",
+   "titolo": "Il tuo coach in tasca (19,99 €)",
+   "titolo_grafica": "Il tuo coach<br>in <em>tasca.</em>",
+   "testo": "Test iniziale, piano di 12 settimane o Express da 6 in base alla data della tua gara, alternative per ogni stazione, timer e ritmo gara nell'app.",
+   "bollo": {
+    "sopra": "GUIDA + APP",
+    "grande": "19,99 €",
+    "sotto": "ACQUISTO UNICO"
+   },
+   "barra": "Primo Traguardo – 19,99 €",
+   "didascalia": "Ti alleni per il tuo primo HYROX ma ogni volta non sai cosa fare? 📱\nCon Primo Traguardo apri l'app e trovi l'allenamento di oggi: test iniziale, piano di 12 settimane o Express da 6 scelto in base alla data della tua gara, alternative per ogni stazione, timer e ritmo gara.\nGuida PDF + app a 19,99 €, acquisto unico, nessun abbonamento.\n\nLink in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  }
+ ]
+}

@@ -98,5 +98,19 @@
   "stile": "energia",
   "trasp": -1,
   "seed": 97
+ },
+ {
+  "data": "2026-12-08",
+  "id": "2026-12-08-reel-stazione-paura",
+  "stile": "grinta",
+  "trasp": 1,
+  "seed": 101
+ },
+ {
+  "data": "2026-12-11",
+  "id": "2026-12-11-reel-da-dove-iniziare",
+  "stile": "carica",
+  "trasp": 2,
+  "seed": 103
  }
 ]

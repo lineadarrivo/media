@@ -61,9 +61,9 @@ h1{font-family:Anton;font-weight:400;text-transform:uppercase;line-height:1.02;f
 .bar{position:absolute;left:84px;right:84px;bottom:150px;background:#FF4419;color:#fff;font-family:Anton;font-size:72px;text-align:center;padding:26px 0}
 .disc{position:absolute;left:84px;bottom:40px;font-size:20px;color:#55585d}
 .stamp{position:absolute;right:84px;top:380px;width:300px;height:300px;border-radius:50%;background:#FF4419;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg)}
-.stamp b{font-family:Anton;font-weight:400;font-size:120px;line-height:1}.stamp span{font-weight:700;font-size:24px;letter-spacing:3px}`;
+.stamp b{font-family:Anton;font-weight:400;font-size:120px;line-height:1}.stamp span{font-weight:700;font-size:21px;letter-spacing:2px;white-space:nowrap}`;
 const lightPost = (c) => `<div class="light"><div class="logo">${flag('#16181B','#ECE8E0',9)}LINEA <b>D'ARRIVO</b></div><h1>${esc(c.titolo_grafica)}</h1>
-${c.testo?`<div class="body">${esc(c.testo)}</div>`:''}${c.bollo?`<div class="stamp"><span>${esc(c.bollo.sopra)}</span><b>${esc(c.bollo.grande)}</b><span>${esc(c.bollo.sotto)}</span></div>`:''}
+${c.testo?`<div class="body">${esc(c.testo)}</div>`:''}${c.bollo?`<div class="stamp"><span>${esc(c.bollo.sopra)}</span><b style="white-space:nowrap${c.bollo.grande.length>4?';font-size:80px':''}">${esc(c.bollo.grande)}</b><span>${esc(c.bollo.sotto)}</span></div>`:''}
 ${c.barra?`<div class="bar">${esc(c.barra)}</div>`:''}<div class="disc">${DISC}</div></div>`;
 
 // ---------- reel 9:16 ----------
