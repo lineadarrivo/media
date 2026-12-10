@@ -112,5 +112,31 @@
   "stile": "carica",
   "trasp": 2,
   "seed": 103
+ },
+ {
+  "data": "2026-12-15",
+  "id": "2026-12-15-reel-hyrox-e-natale",
+  "stile": "epica",
+  "trasp": 1,
+  "seed": 107
+ },
+ {
+  "data": "2026-12-18",
+  "id": "2026-12-18-reel-poco-tempo",
+  "stile": "ritmo",
+  "trasp": -2,
+  "seed": 109
+ },
+ {
+  "data": "2026-12-15",
+  "id": "2026-12-15-reel-hyrox-e-natale",
+  "stile": "epica",
+  "trasp": 1
+ },
+ {
+  "data": "2026-12-18",
+  "id": "2026-12-18-reel-poco-tempo",
+  "stile": "ritmo",
+  "trasp": -2
  }
 ]

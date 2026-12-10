@@ -1,0 +1,207 @@
+{
+ "contenuti": [
+  {
+   "id": "2026-12-14-carosello-allenarsi-a-caso",
+   "tipo": "carosello",
+   "pilastro": "informativo",
+   "data": "2026-12-14",
+   "ora": "18:30",
+   "titolo": "4 segnali che ti stai allenando a caso per il primo HYROX",
+   "slide": [
+    {
+     "etichetta": "Primo HYROX",
+     "titolo": "Ti alleni tanto ma <em>non sai se basta?</em>",
+     "testo": "Ecco 4 segnali che ti stai allenando a caso. E cosa cambiare da subito.",
+     "chiusura": "Salvalo."
+    },
+    {
+     "etichetta": "1 · Decidi lì",
+     "titolo": "Entri in palestra <em>senza un piano.</em>",
+     "testo": "Se ogni volta scegli sul momento, finisci per fare sempre le cose che ti piacciono. Decidi prima cosa fare: corsa, stazioni o tutte e due."
+    },
+    {
+     "etichetta": "2 · Corsa da fresco",
+     "titolo": "Corri solo <em>da riposato.</em>",
+     "testo": "In gara corri sempre dopo una stazione, con le gambe già stanche. Allenati anche così: un po' di corsa subito dopo affondi o squat."
+    },
+    {
+     "etichetta": "3 · Stazioni mai provate",
+     "titolo": "Le stazioni <em>le vedi in gara.</em>",
+     "testo": "Non serve avere tutti gli attrezzi: zaino al posto della sandbag, panca o tappetino al posto della slitta. L'importante è aver provato il movimento."
+    },
+    {
+     "etichetta": "4 · Nessuna data",
+     "titolo": "Non sai <em>quanto manca.</em>",
+     "testo": "Senza la data della gara non sai quando aumentare e quando scaricare. Parti dalla data e conta le settimane all'indietro."
+    },
+    {
+     "etichetta": "Il piano completo",
+     "titolo": "Ogni giorno sai <em>cosa fare.</em>",
+     "testo": "In Primo Traguardo il piano parte dalla data della tua gara e ti dice l'allenamento di oggi, con le alternative per ogni stazione.",
+     "chiusura": "Link in bio."
+    }
+   ],
+   "didascalia": "Ti alleni tanto ma non sai se ti stai preparando davvero per il tuo primo HYROX? 🤔\nDecidi sul momento, corri solo da riposato, le stazioni non le provi mai e non conti le settimane che mancano: sono i 4 segnali di un allenamento a caso.\nSalvalo e controlla quanti ne hai.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-15-reel-hyrox-e-natale",
+   "tipo": "reel",
+   "pilastro": "intrattenimento",
+   "voce": false,
+   "musica": "epica",
+   "trasp": 1,
+   "seed": 107,
+   "data": "2026-12-15",
+   "ora": "18:30",
+   "titolo": "Quando prepari HYROX e arriva Natale",
+   "scene": [
+    {
+     "etichetta": "Ti riconosci?",
+     "titolo": "Prepari HYROX e <em>arriva Natale.</em>",
+     "rivela": {
+      "testo": "Lo sappiamo come va."
+     }
+    },
+    {
+     "etichetta": "Il cenone",
+     "titolo": "Domani corro.<br><em>Forse.</em>",
+     "rivela": {
+      "testo": "Dopo il terzo dolce, sicuramente."
+     }
+    },
+    {
+     "etichetta": "La palestra chiusa",
+     "titolo": "Il salotto diventa <em>la Roxzone.</em>",
+     "rivela": {
+      "testo": "Affondi tra il divano e l'albero."
+     }
+    },
+    {
+     "etichetta": "Il regalo",
+     "titolo": "Una corda per saltare.<br><em>L'hai chiesta tu.</em>",
+     "rivela": {
+      "testo": "E sei pure contento."
+     }
+    },
+    {
+     "etichetta": "Il giorno dopo",
+     "titolo": "I burpee più lenti <em>della tua vita.</em>",
+     "rivela": {
+      "testo": "Ma li fai lo stesso."
+     }
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     }
+    }
+   ],
+   "didascalia": "Il cenone, la palestra chiusa e i burpee del giorno dopo: chi prepara HYROX a dicembre lo sa 🎄\nTagga chi si allena con te anche durante le feste e scrivi nei commenti qual è la tua.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-16-post-skierg-anche",
+   "tipo": "post",
+   "pilastro": "informativo",
+   "data": "2026-12-16",
+   "ora": "18:30",
+   "titolo": "Allo SkiErg piega le anche, non solo le braccia",
+   "etichetta": "Primo HYROX",
+   "titolo_grafica": "x",
+   "slide": [
+    {
+     "etichetta": "SkiErg",
+     "titolo": "Allo SkiErg <em>piega le anche.</em>",
+     "testo": "Braccia in alto, poi tira giù piegando le anche come in un piccolo inchino, con le ginocchia morbide. Le braccia accompagnano, il lavoro lo fanno busto e gambe. È la prima stazione: partire tranquillo ti salva il resto della gara.",
+     "chiusura": "Salvalo."
+    }
+   ],
+   "didascalia": "Allo SkiErg tiri solo con le braccia e dopo un minuto bruciano già? 🎿\nPiega le anche come in un piccolo inchino e lascia lavorare busto e gambe: le braccia accompagnano. È la prima stazione, quindi parti tranquillo.\nSalvalo e provalo al prossimo allenamento.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-18-reel-poco-tempo",
+   "tipo": "reel",
+   "pilastro": "identitario",
+   "voce": true,
+   "tono_voce": "caldo",
+   "musica": "ritmo",
+   "trasp": -2,
+   "seed": 109,
+   "data": "2026-12-18",
+   "ora": "18:30",
+   "titolo": "Lavoro, famiglia, poco tempo? Il primo HYROX ci sta lo stesso (con voce)",
+   "scene": [
+    {
+     "etichetta": "Il dubbio",
+     "titolo": "Lavoro, famiglia, <em>poco tempo?</em>",
+     "rivela": {
+      "testo": "E pensi che HYROX non faccia per te."
+     },
+     "voce": "Lavoro, famiglia, poco tempo? E pensi che Hyrox non faccia per te."
+    },
+    {
+     "etichetta": "Non sei l'unico",
+     "titolo": "Quasi nessuno <em>ha tempo libero.</em>",
+     "rivela": {
+      "testo": "Chi arriva al traguardo lo trova un pezzo alla volta."
+     },
+     "voce": "Quasi nessuno ha tempo libero. Chi arriva al traguardo lo trova un pezzo alla volta."
+    },
+    {
+     "etichetta": "In cosa crediamo",
+     "titolo": "Non serve allenarsi <em>ogni giorno.</em>",
+     "rivela": {
+      "testo": "Serve che ogni allenamento abbia un senso."
+     },
+     "voce": "Non serve allenarsi ogni giorno. Serve che ogni allenamento abbia un senso."
+    },
+    {
+     "etichetta": "La soluzione",
+     "titolo": "Sai già <em>cosa fare oggi.</em>",
+     "rivela": {
+      "testo": "Niente tempo perso a decidere."
+     },
+     "voce": "Sai già cosa fare oggi. Niente tempo perso a decidere."
+    },
+    {
+     "etichetta": "Il traguardo",
+     "titolo": "Il primo HYROX<br><em>ci sta.</em>",
+     "rivela": {
+      "testo": "Anche nella tua settimana."
+     },
+     "voce": "Il primo Hyrox ci sta. Anche nella tua settimana."
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     },
+     "voce": "La checklist del giorno gara. Scrivi checklist nei commenti."
+    }
+   ],
+   "didascalia": "Lavoro, famiglia, mille impegni: pensi che il primo HYROX non faccia per te? 🤍\nNon serve allenarsi ogni giorno, serve che ogni allenamento abbia un senso. Quando sai già cosa fare, non perdi tempo a decidere.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-20-post-regalati-il-traguardo",
+   "tipo": "post",
+   "pilastro": "commerciale",
+   "stile": "chiaro",
+   "data": "2026-12-20",
+   "ora": "10:00",
+   "titolo": "Un regalo per te: il tuo primo HYROX (19,99 €)",
+   "titolo_grafica": "Un regalo<br><em>per te.</em>",
+   "testo": "Guida PDF + app: test iniziale, piano di 12 settimane o Express da 6 in base alla data della tua gara, alternative per ogni stazione, timer e ritmo gara.",
+   "bollo": {
+    "sopra": "GUIDA + APP",
+    "grande": "19,99 €",
+    "sotto": "ACQUISTO UNICO"
+   },
+   "barra": "Primo Traguardo – 19,99 €",
+   "didascalia": "Quest'anno il regalo più bello è per te: il tuo primo HYROX 🎁\nCon Primo Traguardo hai la guida PDF e l'app con il piano costruito sulla data della tua gara, le alternative per ogni stazione, timer e ritmo gara.\nGuida PDF + app a 19,99 €, acquisto unico, nessun abbonamento.\n\nLink in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  }
+ ]
+}
