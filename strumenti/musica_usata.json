@@ -138,5 +138,19 @@
   "id": "2026-12-18-reel-poco-tempo",
   "stile": "ritmo",
   "trasp": -2
+ },
+ {
+  "data": "2026-12-22",
+  "id": "2026-12-22-reel-perche-hyrox",
+  "stile": "energia",
+  "trasp": 2,
+  "seed": 113
+ },
+ {
+  "data": "2026-12-25",
+  "id": "2026-12-25-reel-allenamenti-saltati",
+  "stile": "grinta",
+  "trasp": -1,
+  "seed": 127
  }
 ]

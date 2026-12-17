@@ -1,0 +1,213 @@
+{
+ "contenuti": [
+  {
+   "id": "2026-12-21-carosello-palestra-chiusa",
+   "tipo": "carosello",
+   "pilastro": "informativo",
+   "data": "2026-12-21",
+   "ora": "18:30",
+   "titolo": "Palestra chiusa per le feste? Allenati per HYROX a casa",
+   "slide": [
+    {
+     "etichetta": "Primo HYROX",
+     "titolo": "Palestra chiusa <em>per le feste?</em>",
+     "testo": "Non devi fermarti. Ecco 3 esercizi per preparare le stazioni a casa, e un giro completo da fare quando vuoi.",
+     "chiusura": "Salvalo per le feste."
+    },
+    {
+     "etichetta": "1 · Sandbag Lunges",
+     "titolo": "Affondi con <em>lo zaino.</em>",
+     "testo": "Riempi uno zaino con libri o bottiglie d'acqua e cammina in affondo. Passi normali, il ginocchio dietro tocca terra, poi torna bene in piedi."
+    },
+    {
+     "etichetta": "2 · Burpee Broad Jump",
+     "titolo": "Burpee e <em>salto corto.</em>",
+     "testo": "Non serve nessun attrezzo. Petto a terra, poi un salto in avanti a piedi uniti. Meglio salti corti e tutti uguali che uno lungo e poi il fiatone."
+    },
+    {
+     "etichetta": "3 · Wall Ball",
+     "titolo": "Squat e <em>spinta in alto.</em>",
+     "testo": "Due manubri leggeri o due bottiglie d'acqua. Scendi bene nello squat, poi sali e spingi le braccia sopra la testa in un solo movimento."
+    },
+    {
+     "etichetta": "Il giro completo",
+     "titolo": "Ripeti <em>3 volte.</em>",
+     "lista": [
+      "5 minuti di corsa facile, fuori",
+      "20 affondi con lo zaino",
+      "10 burpee con salto corto",
+      "20 squat con spinta in alto"
+     ],
+     "chiusura": "Salvalo."
+    },
+    {
+     "etichetta": "Il piano completo",
+     "titolo": "Un'alternativa <em>per ogni stazione.</em>",
+     "testo": "In Primo Traguardo trovi come allenare tutte e 8 le stazioni anche senza gli attrezzi HYROX, dentro un piano basato sulla data della tua gara.",
+     "chiusura": "Link in bio."
+    }
+   ],
+   "didascalia": "La palestra chiude per le feste e hai paura di perdere il ritmo? 🎄\nTi bastano uno zaino, due bottiglie d'acqua e un po' di spazio: affondi, burpee con salto corto, squat con spinta e corsa facile fuori.\nSalvalo e mandalo a chi si allena con te.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-22-reel-perche-hyrox",
+   "tipo": "reel",
+   "pilastro": "intrattenimento",
+   "voce": false,
+   "musica": "energia",
+   "trasp": 2,
+   "seed": 113,
+   "data": "2026-12-22",
+   "ora": "18:30",
+   "titolo": "Perché hai deciso di fare HYROX? Di' la verità",
+   "scene": [
+    {
+     "etichetta": "Di' la verità",
+     "titolo": "Perché hai deciso <em>di fare HYROX?</em>",
+     "rivela": {
+      "testo": "Quella vera, non quella bella."
+     }
+    },
+    {
+     "etichetta": "L'amico",
+     "titolo": "«Dai, ci <em>iscriviamo.»</em>",
+     "rivela": {
+      "testo": "E hai detto sì senza sapere cosa fosse."
+     }
+    },
+    {
+     "etichetta": "Il video",
+     "titolo": "Sembrava <em>quasi facile.</em>",
+     "rivela": {
+      "testo": "Visto dal divano."
+     }
+    },
+    {
+     "etichetta": "La scusa",
+     "titolo": "«Così torno <em>in forma.»</em>",
+     "rivela": {
+      "testo": "Poi hai scoperto i burpee con il salto."
+     }
+    },
+    {
+     "etichetta": "La verità",
+     "titolo": "Volevi metterti <em>alla prova.</em>",
+     "rivela": {
+      "testo": "E quello non passa."
+     }
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     }
+    }
+   ],
+   "didascalia": "Un amico che ti ha convinto, un video visto dal divano o la voglia di metterti alla prova? 😅\nRaccontaci nei commenti qual è il tuo perché e tagga chi ti ha tirato dentro.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-23-post-farmers-cammina",
+   "tipo": "post",
+   "pilastro": "informativo",
+   "data": "2026-12-23",
+   "ora": "18:30",
+   "titolo": "Farmers Carry: cammina, non correre",
+   "etichetta": "Primo HYROX",
+   "titolo_grafica": "x",
+   "slide": [
+    {
+     "etichetta": "Farmers Carry",
+     "titolo": "Cammina, <em>non correre.</em>",
+     "testo": "Con due pesi in mano il passo svelto e regolare è più efficiente della corsa. Braccia lungo i fianchi, schiena dritta. Se la presa cede puoi appoggiare i pesi a terra un attimo: è permesso. Trascinarli no.",
+     "chiusura": "Salvalo."
+    }
+   ],
+   "didascalia": "Al Farmers Carry ti viene voglia di correre per finire prima? 🏋️\nCammina a passo svelto e regolare: con due pesi in mano è più efficiente. Schiena dritta, e se la presa cede appoggia un attimo e riparti.\nSalvalo e provalo con due manubri o due kettlebell.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-25-reel-allenamenti-saltati",
+   "tipo": "reel",
+   "pilastro": "identitario",
+   "voce": true,
+   "tono_voce": "caldo",
+   "musica": "grinta",
+   "trasp": -1,
+   "seed": 127,
+   "data": "2026-12-25",
+   "ora": "18:30",
+   "titolo": "Hai saltato qualche allenamento? Non hai rovinato tutto (con voce)",
+   "scene": [
+    {
+     "etichetta": "Il dubbio",
+     "titolo": "Hai saltato <em>gli allenamenti?</em>",
+     "rivela": {
+      "testo": "E ora pensi di aver rovinato tutto."
+     },
+     "voce": "Hai saltato gli allenamenti? E ora pensi di aver rovinato tutto."
+    },
+    {
+     "etichetta": "Succede",
+     "titolo": "Le settimane storte <em>esistono.</em>",
+     "rivela": {
+      "testo": "Fanno parte della strada."
+     },
+     "voce": "Le settimane storte esistono. Fanno parte della strada."
+    },
+    {
+     "etichetta": "In cosa crediamo",
+     "titolo": "Non devi <em>recuperare tutto.</em>",
+     "rivela": {
+      "testo": "Niente allenamenti doppi per punirti."
+     },
+     "voce": "Non devi recuperare tutto. Niente allenamenti doppi per punirti."
+    },
+    {
+     "etichetta": "La soluzione",
+     "titolo": "Riparti da <em>dove eri.</em>",
+     "rivela": {
+      "testo": "Con il prossimo allenamento, e basta."
+     },
+     "voce": "Riparti da dove eri. Con il prossimo allenamento, e basta."
+    },
+    {
+     "etichetta": "Ricordalo",
+     "titolo": "Il traguardo <em>ti aspetta.</em>",
+     "rivela": {
+      "testo": "Un allenamento alla volta."
+     },
+     "voce": "Il traguardo ti aspetta. Un allenamento alla volta."
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     },
+     "voce": "La checklist del giorno gara. Scrivi checklist nei commenti."
+    }
+   ],
+   "didascalia": "Tra feste e impegni hai saltato qualche allenamento e pensi di aver rovinato tutto? 🤍\nLe settimane storte esistono. Non devi recuperare tutto insieme: riparti da dove eri, con il prossimo allenamento.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-27-post-anno-nuovo",
+   "tipo": "post",
+   "pilastro": "commerciale",
+   "stile": "chiaro",
+   "data": "2026-12-27",
+   "ora": "10:00",
+   "titolo": "Anno nuovo, si parte: il tuo primo HYROX (19,99 €)",
+   "titolo_grafica": "Anno nuovo,<br><em>si parte.</em>",
+   "testo": "Il piano per il tuo primo HYROX, guida PDF + app: scegli la data della gara e sai cosa fare a ogni allenamento. Con l'alternativa per ogni stazione, se la tua palestra non ha gli attrezzi.",
+   "bollo": {
+    "sopra": "GUIDA + APP",
+    "grande": "19,99 €",
+    "sotto": "ACQUISTO UNICO"
+   },
+   "barra": "Primo Traguardo – 19,99 €",
+   "didascalia": "Vuoi fare il tuo primo HYROX nel nuovo anno ma non sai da dove partire? 🏁\nCon Primo Traguardo scegli la data della gara e l'app ti dice cosa fare a ogni allenamento, con l'alternativa per ogni stazione se ti mancano gli attrezzi.\nGuida PDF + app a 19,99 €, acquisto unico, nessun abbonamento.\n\nLink in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  }
+ ]
+}
