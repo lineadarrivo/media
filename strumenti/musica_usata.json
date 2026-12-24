@@ -152,5 +152,31 @@
   "stile": "grinta",
   "trasp": -1,
   "seed": 127
+ },
+ {
+  "data": "2026-12-29",
+  "id": "2026-12-29-reel-buoni-propositi",
+  "stile": "carica",
+  "trasp": -1,
+  "seed": 131
+ },
+ {
+  "data": "2027-01-01",
+  "id": "2027-01-01-reel-quest-anno-il-primo",
+  "stile": "ritmo",
+  "trasp": 1,
+  "seed": 137
+ },
+ {
+  "data": "2026-12-29",
+  "id": "2026-12-29-reel-buoni-propositi",
+  "stile": "carica",
+  "trasp": -1
+ },
+ {
+  "data": "2027-01-01",
+  "id": "2027-01-01-reel-quest-anno-il-primo",
+  "stile": "ritmo",
+  "trasp": 1
  }
 ]

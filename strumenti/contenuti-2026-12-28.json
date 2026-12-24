@@ -1,0 +1,199 @@
+{
+ "contenuti": [
+  {
+   "id": "2026-12-28-carosello-scegli-la-gara",
+   "tipo": "carosello",
+   "pilastro": "informativo",
+   "data": "2026-12-28",
+   "ora": "18:30",
+   "titolo": "Primo HYROX nel 2027? 4 scelte per la tua prima gara",
+   "slide": [
+    {
+     "etichetta": "Primo HYROX",
+     "titolo": "Primo HYROX <em>nel 2027?</em>",
+     "testo": "Prima di iscriverti ci sono 4 scelte da fare bene. Così parti con il piede giusto.",
+     "chiusura": "Salvalo."
+    },
+    {
+     "etichetta": "1 · La categoria",
+     "titolo": "Scegli <em>Open.</em>",
+     "testo": "Pro ha pesi più pesanti ed è pensata per chi ha già esperienza. Al primo HYROX l'obiettivo è arrivare in fondo: Open è la scelta giusta."
+    },
+    {
+     "etichetta": "2 · Da solo o in due",
+     "titolo": "Doubles, <em>con un amico.</em>",
+     "testo": "In coppia correte insieme tutti gli 8 km e vi dividete il lavoro alle stazioni. Un buon modo per iniziare senza sentirti solo."
+    },
+    {
+     "etichetta": "3 · La data",
+     "titolo": "Lasciati <em>il tempo.</em>",
+     "testo": "Con 12 settimane prepari tutto con calma. Se ne hai meno e parti già da una buona base, si può fare anche in 6."
+    },
+    {
+     "etichetta": "4 · La città",
+     "titolo": "Meglio <em>vicino a casa.</em>",
+     "testo": "Meno viaggio vuol dire meno stress: arrivi riposato, conosci la strada e porti chi fa il tifo per te."
+    },
+    {
+     "etichetta": "Il piano",
+     "titolo": "Hai la data? <em>Il piano c'è.</em>",
+     "testo": "In Primo Traguardo inserisci la data della gara: l'app sceglie il piano da 12 o da 6 settimane e ti dice da che settimana partire.",
+     "chiusura": "Link in bio."
+    }
+   ],
+   "didascalia": "Vuoi fare il tuo primo HYROX nel 2027 ma non sai che gara scegliere? 🏁\nCategoria Open, da solo o in Doubles con un amico, una data che ti lascia il tempo e una città comoda: sono le 4 scelte che contano.\nSalvalo e mandalo a chi vuole iscriversi con te.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-29-reel-buoni-propositi",
+   "tipo": "reel",
+   "pilastro": "intrattenimento",
+   "voce": false,
+   "musica": "carica",
+   "trasp": -1,
+   "seed": 131,
+   "data": "2026-12-29",
+   "ora": "18:30",
+   "titolo": "I buoni propositi di chi prepara HYROX (e come finiscono)",
+   "scene": [
+    {
+     "etichetta": "Anno nuovo",
+     "titolo": "I buoni propositi <em>per HYROX?</em>",
+     "rivela": {
+      "testo": "Ecco come finiscono davvero."
+     }
+    },
+    {
+     "etichetta": "1 gennaio",
+     "titolo": "«Corro <em>ogni giorno.»</em>",
+     "rivela": {
+      "testo": "Il 3 gennaio piove."
+     }
+    },
+    {
+     "etichetta": "I burpee",
+     "titolo": "«Niente più <em>lamentele.»</em>",
+     "rivela": {
+      "testo": "Al decimo burpee cambi idea."
+     }
+    },
+    {
+     "etichetta": "La slitta",
+     "titolo": "«Quest'anno <em>la spingo io.»</em>",
+     "rivela": {
+      "testo": "La slitta non è d'accordo."
+     }
+    },
+    {
+     "etichetta": "Quello vero",
+     "titolo": "«Mi iscrivo <em>alla gara.»</em>",
+     "rivela": {
+      "testo": "Questo sì: tienilo."
+     }
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     }
+    }
+   ],
+   "didascalia": "Corsa ogni giorno, niente lamentele ai burpee, la slitta che finalmente collabora… quale buon proposito hai già rotto? 😅\nScrivilo nei commenti e tagga chi si allena con te. L'unico da tenere è quello della gara.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2026-12-30-post-sled-push-non-fermarti",
+   "tipo": "post",
+   "pilastro": "informativo",
+   "data": "2026-12-30",
+   "ora": "18:30",
+   "titolo": "Sled Push: non fermare la slitta",
+   "etichetta": "Primo HYROX",
+   "titolo_grafica": "x",
+   "slide": [
+    {
+     "etichetta": "Sled Push",
+     "titolo": "Non fermare <em>la slitta.</em>",
+     "testo": "Ripartire da fermo è la parte più faticosa. Corpo basso e inclinato in avanti, braccia salde, passi corti e continui. Meglio lenta ma sempre in movimento che veloce e poi ferma.",
+     "chiusura": "Salvalo."
+    }
+   ],
+   "didascalia": "Alla slitta parti a tutta e dopo pochi metri sei fermo? 🛷\nOgni ripartenza da ferma costa fatica. Corpo basso, braccia salde e passi corti e continui: meglio lenta ma sempre in movimento.\nSalvalo e provalo al prossimo allenamento.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2027-01-01-reel-quest-anno-il-primo",
+   "tipo": "reel",
+   "pilastro": "identitario",
+   "voce": true,
+   "tono_voce": "caldo",
+   "musica": "ritmo",
+   "trasp": 1,
+   "seed": 137,
+   "data": "2027-01-01",
+   "ora": "18:30",
+   "titolo": "Quest'anno il tuo primo HYROX? Non devi essere già pronto (con voce)",
+   "scene": [
+    {
+     "etichetta": "Anno nuovo",
+     "titolo": "Quest'anno il tuo <em>primo HYROX?</em>",
+     "rivela": {
+      "testo": "E una parte di te ha già paura."
+     },
+     "voce": "Quest'anno il tuo primo Hyrox? E una parte di te ha già paura."
+    },
+    {
+     "etichetta": "È normale",
+     "titolo": "Non devi essere <em>già pronto.</em>",
+     "rivela": {
+      "testo": "Pronto ci diventi, allenandoti."
+     },
+     "voce": "Non devi essere già pronto. Pronto ci diventi, allenandoti."
+    },
+    {
+     "etichetta": "In cosa crediamo",
+     "titolo": "Non devi <em>vincere.</em>",
+     "rivela": {
+      "testo": "Devi arrivare al traguardo, a modo tuo."
+     },
+     "voce": "Non devi vincere. Devi arrivare al traguardo, a modo tuo."
+    },
+    {
+     "etichetta": "Il primo passo",
+     "titolo": "Scegli <em>una data.</em>",
+     "rivela": {
+      "testo": "Poi un allenamento alla volta."
+     },
+     "voce": "Scegli una data. Poi, un allenamento alla volta."
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     },
+     "voce": "La checklist del giorno gara. Scrivi checklist nei commenti."
+    }
+   ],
+   "didascalia": "Quest'anno vuoi fare il tuo primo HYROX ma una parte di te ha già paura? 🤍\nNon devi essere già pronto e non devi vincere: scegli una data e poi un allenamento alla volta.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2027-01-03-post-traguardo-2027",
+   "tipo": "post",
+   "pilastro": "commerciale",
+   "stile": "chiaro",
+   "data": "2027-01-03",
+   "ora": "10:00",
+   "titolo": "Traguardo 2027: il piano per il tuo primo HYROX (19,99 €)",
+   "titolo_grafica": "Traguardo<br><em>2027.</em>",
+   "testo": "Il piano per il tuo primo HYROX, guida PDF + app: inserisci la data della gara e sai cosa fare a ogni allenamento, anche se la tua palestra non ha gli attrezzi.",
+   "bollo": {
+    "sopra": "GUIDA + APP",
+    "grande": "19,99 €",
+    "sotto": "ACQUISTO UNICO"
+   },
+   "barra": "Primo Traguardo – 19,99 €",
+   "didascalia": "Il primo HYROX è nei tuoi propositi per il 2027 ma non sai come prepararlo? 🏁\nCon Primo Traguardo inserisci la data della gara e l'app ti dice cosa fare a ogni allenamento, con l'alternativa per ogni stazione se ti mancano gli attrezzi.\nGuida PDF + app a 19,99 €, acquisto unico, nessun abbonamento.\n\nLink in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  }
+ ]
+}
