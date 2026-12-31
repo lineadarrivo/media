@@ -178,5 +178,31 @@
   "id": "2027-01-01-reel-quest-anno-il-primo",
   "stile": "ritmo",
   "trasp": 1
+ },
+ {
+  "data": "2027-01-05",
+  "id": "2027-01-05-reel-chi-fa-il-primo-hyrox",
+  "stile": "epica",
+  "trasp": 2,
+  "seed": 139
+ },
+ {
+  "data": "2027-01-08",
+  "id": "2027-01-08-reel-gennaio-in-palestra",
+  "stile": "energia",
+  "trasp": -2,
+  "seed": 149
+ },
+ {
+  "data": "2027-01-05",
+  "id": "2027-01-05-reel-chi-fa-il-primo-hyrox",
+  "stile": "epica",
+  "trasp": 2
+ },
+ {
+  "data": "2027-01-08",
+  "id": "2027-01-08-reel-gennaio-in-palestra",
+  "stile": "energia",
+  "trasp": -2
  }
 ]

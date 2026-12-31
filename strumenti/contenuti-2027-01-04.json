@@ -1,0 +1,199 @@
+{
+ "contenuti": [
+  {
+   "id": "2027-01-04-carosello-allena-la-corsa",
+   "tipo": "carosello",
+   "pilastro": "informativo",
+   "data": "2027-01-04",
+   "ora": "18:30",
+   "titolo": "Il 59% del primo HYROX è corsa: 4 modi per allenarla",
+   "slide": [
+    {
+     "etichetta": "Il dato",
+     "titolo": "Il <em>59%</em> della gara è corsa.",
+     "testo": "Lo dice uno studio su HYROX (Frontiers in Physiology, 2025). Ecco 4 modi per allenarla, anche se parti da zero.",
+     "chiusura": "Salvalo."
+    },
+    {
+     "etichetta": "1 · Il formato",
+     "titolo": "8 volte <em>1 km.</em>",
+     "testo": "Non corri 8 km di fila: corri 1 km, fai una stazione e riparti. In allenamento abituati a ripartire dopo ogni esercizio."
+    },
+    {
+     "etichetta": "2 · Gambe stanche",
+     "titolo": "Corri <em>dopo la fatica.</em>",
+     "testo": "Dopo affondi o squat, subito qualche minuto di corsa. Le gambe imparano a correre anche quando sono già stanche."
+    },
+    {
+     "etichetta": "3 · Il primo km",
+     "titolo": "Parti <em>più piano.</em>",
+     "testo": "All'inizio l'adrenalina ti spinge troppo forte. Un ritmo a cui riesci ancora a parlare ti porta fino in fondo."
+    },
+    {
+     "etichetta": "4 · La base",
+     "titolo": "Una corsa <em>facile.</em>",
+     "testo": "Ogni settimana una corsa tranquilla, senza guardare il ritmo. È la base su cui costruisci tutto il resto."
+    },
+    {
+     "etichetta": "Il piano",
+     "titolo": "La corsa è <em>già nel piano.</em>",
+     "testo": "In Primo Traguardo ogni allenamento ti dice cosa fare, corsa compresa, anche se parti da zero.",
+     "chiusura": "Link in bio."
+    }
+   ],
+   "didascalia": "Ti preoccupano le stazioni, ma hai pensato alla corsa? 🏃\nIl 59% della gara è corsa (Frontiers in Physiology, 2025): 8 volte 1 km, con una stazione in mezzo. Allenati a ripartire, corri anche da stanco, parti piano e tieni una corsa facile a settimana.\nSalvalo per il prossimo allenamento.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2027-01-05-reel-chi-fa-il-primo-hyrox",
+   "tipo": "reel",
+   "pilastro": "identitario",
+   "voce": false,
+   "musica": "epica",
+   "trasp": 2,
+   "seed": 139,
+   "data": "2027-01-05",
+   "ora": "18:30",
+   "titolo": "Chi fa il primo HYROX? Gente come te",
+   "scene": [
+    {
+     "etichetta": "Primo HYROX",
+     "titolo": "Chi fa il suo <em>primo HYROX?</em>",
+     "rivela": {
+      "testo": "Non chi pensi tu."
+     }
+    },
+    {
+     "etichetta": "Chi lavora",
+     "titolo": "Chi esce dal lavoro <em>alle sette.</em>",
+     "rivela": {
+      "testo": "E si allena lo stesso."
+     }
+    },
+    {
+     "etichetta": "Chi corre piano",
+     "titolo": "Chi corre <em>piano.</em>",
+     "rivela": {
+      "testo": "E arriva in fondo lo stesso."
+     }
+    },
+    {
+     "etichetta": "Chi parte da zero",
+     "titolo": "Chi non ha mai visto <em>una slitta.</em>",
+     "rivela": {
+      "testo": "E la spinge per la prima volta."
+     }
+    },
+    {
+     "etichetta": "Chi ha paura",
+     "titolo": "Chi ha <em>paura.</em>",
+     "rivela": {
+      "testo": "E si iscrive lo stesso."
+     }
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     }
+    }
+   ],
+   "didascalia": "Pensi che il primo HYROX sia solo per chi è già un atleta? 🤍\nLo fa chi lavora tutto il giorno, chi corre piano, chi non ha mai spinto una slitta. E chi ha paura, ma si iscrive lo stesso. Non serve essere atleti: serve partire.\nTagga chi lo farebbe con te.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2027-01-06-post-sled-pull-gambe",
+   "tipo": "post",
+   "pilastro": "informativo",
+   "data": "2027-01-06",
+   "ora": "18:30",
+   "titolo": "Sled Pull: tira con le gambe, non solo con le braccia",
+   "etichetta": "Primo HYROX",
+   "titolo_grafica": "x",
+   "slide": [
+    {
+     "etichetta": "Sled Pull",
+     "titolo": "Tira con <em>le gambe.</em>",
+     "testo": "Se tiri solo con le braccia, dopo pochi metri sono finite. Piedi ben piantati, ginocchia piegate e busto un po' indietro: spingi con le gambe e porta la corda mano dopo mano.",
+     "chiusura": "Salvalo."
+    }
+   ],
+   "didascalia": "Alla Sled Pull dopo pochi metri ti bruciano le braccia? 💪\nLe braccia da sole non bastano. Piedi ben piantati, ginocchia piegate, busto un po' indietro: spingi con le gambe e porta la corda mano dopo mano.\nSalvalo e provalo al prossimo allenamento.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2027-01-08-reel-gennaio-in-palestra",
+   "tipo": "reel",
+   "pilastro": "intrattenimento",
+   "voce": true,
+   "tono_voce": "energico",
+   "musica": "energia",
+   "trasp": -2,
+   "seed": 149,
+   "data": "2027-01-08",
+   "ora": "18:30",
+   "titolo": "Gennaio in palestra quando prepari HYROX (con voce)",
+   "scene": [
+    {
+     "etichetta": "Gennaio",
+     "titolo": "Gennaio in palestra <em>e prepari HYROX?</em>",
+     "rivela": {
+      "testo": "Ecco cosa ti aspetta."
+     },
+     "voce": "Gennaio in palestra e prepari Hyrox? Ecco cosa ti aspetta."
+    },
+    {
+     "etichetta": "Il vogatore",
+     "titolo": "Il vogatore <em>è occupato.</em>",
+     "rivela": {
+      "testo": "Anche lo SkiErg. Tu fai affondi con lo zaino."
+     },
+     "voce": "Il vogatore è occupato. Anche lo ski erg. Tu fai affondi con lo zaino."
+    },
+    {
+     "etichetta": "La zona pesi",
+     "titolo": "La zona pesi <em>è piena.</em>",
+     "rivela": {
+      "testo": "Prendi due manubri e cammina: Farmers Carry."
+     },
+     "voce": "La zona pesi è piena. Prendi due manubri e cammina: farmers carry."
+    },
+    {
+     "etichetta": "Febbraio",
+     "titolo": "A febbraio <em>si svuota.</em>",
+     "rivela": {
+      "testo": "Tu sei ancora lì. Ed è questo che conta."
+     },
+     "voce": "A febbraio si svuota. Tu sei ancora lì. Ed è questo che conta."
+    },
+    {
+     "etichetta": "Gratis",
+     "titolo": "La checklist del <em>giorno gara.</em>",
+     "rivela": {
+      "campo": "CHECKLIST",
+      "invito": "Scrivi CHECKLIST nei commenti"
+     },
+     "voce": "La checklist del giorno gara. Scrivi checklist nei commenti."
+    }
+   ],
+   "didascalia": "Gennaio in palestra: vogatore occupato, zona pesi piena e mille nuovi propositi 😅\nSe prepari HYROX non ti fermi: affondi con lo zaino, Farmers Carry con due manubri e avanti. A febbraio la palestra si svuota, tu ci sei ancora.\nTagga chi si allena con te.\n\nScrivi CHECKLIST nei commenti e ti mando la checklist del giorno gara.\n\nPrimo Traguardo: il piano per il tuo primo HYROX. Link in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  },
+  {
+   "id": "2027-01-10-post-parti-da-zero",
+   "tipo": "post",
+   "pilastro": "commerciale",
+   "stile": "chiaro",
+   "data": "2027-01-10",
+   "ora": "10:00",
+   "titolo": "Parti da zero: il piano per il tuo primo HYROX (19,99 €)",
+   "titolo_grafica": "Parti<br><em>da zero.</em>",
+   "testo": "Il piano per il tuo primo HYROX, guida PDF + app: inserisci la data della gara e sai cosa fare a ogni allenamento, con l'alternativa per ogni stazione se ti mancano gli attrezzi.",
+   "bollo": {
+    "sopra": "GUIDA + APP",
+    "grande": "19,99 €",
+    "sotto": "ACQUISTO UNICO"
+   },
+   "barra": "Primo Traguardo – 19,99 €",
+   "didascalia": "Vuoi fare il tuo primo HYROX ma non sai da dove iniziare? 🏁\nCon Primo Traguardo inserisci la data della gara e l'app sceglie il piano da 12 o da 6 settimane e ti dice cosa fare a ogni allenamento, anche se la tua palestra non ha tutti gli attrezzi.\nGuida PDF + app a 19,99 €, acquisto unico, nessun abbonamento.\n\nLink in bio.\n\nGuida indipendente, non affiliata a HYROX."
+  }
+ ]
+}
